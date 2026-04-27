@@ -1,0 +1,485 @@
+{
+  "admin": {
+    "email": "admin@example.com",
+    "password": "Admin@123",
+    "displayName": "System Admin",
+    "role": "admin"
+  },
+  "categories": [
+    "Authorization Engine Identities",
+    "Authorization Engine Access Requests",
+    "Authorization Engine Devices",
+    "Authorization Engine Incidents",
+    "Authorization Engine Audit Logs"
+  ],
+  "departments": [
+    "Security Admin",
+    "Access Manager",
+    "Compliance Officer",
+    "System Auditor"
+  ],
+  "records": [
+    {
+      "title": "Authorization Engine Incident Alert",
+      "description": "Identity Code: AEI-2026-0001 | Name: Aarav Sharma | Category: Authorization Operations | Owner Name: Aarav Sharma",
+      "status": "Active"
+    },
+    {
+      "title": "Authorization Engine Audit Log Review",
+      "description": "Identity Code: AEI-2026-0002 | Name: Diya Patel | Category: Authorization Service | Owner Name: Diya Patel",
+      "status": "Pending Review"
+    },
+    {
+      "title": "Authorization Engine Threat Signal",
+      "description": "Identity Code: AEI-2026-0003 | Name: Rohan Mehta | Category: Authorization Review | Owner Name: Rohan Mehta",
+      "status": "Approved"
+    },
+    {
+      "title": "Authorization Engine Access Request",
+      "description": "Identity Code: AEI-2026-0004 | Name: Ananya Rao | Category: Authorization Support | Owner Name: Ananya Rao",
+      "status": "In Progress"
+    },
+    {
+      "title": "Authorization Engine Incident Alert",
+      "description": "Identity Code: AEI-2026-0005 | Name: Kabir Singh | Category: Authorization Operations | Owner Name: Kabir Singh",
+      "status": "Closed"
+    },
+    {
+      "title": "Authorization Engine Audit Log Review",
+      "description": "Identity Code: AEI-2026-0006 | Name: Isha Nair | Category: Authorization Service | Owner Name: Isha Nair",
+      "status": "Escalated"
+    },
+    {
+      "title": "Authorization Engine Threat Signal",
+      "description": "Identity Code: AEI-2026-0007 | Name: Arjun Verma | Category: Authorization Review | Owner Name: Arjun Verma",
+      "status": "Active"
+    },
+    {
+      "title": "Authorization Engine Access Request",
+      "description": "Identity Code: AEI-2026-0008 | Name: Meera Iyer | Category: Authorization Support | Owner Name: Meera Iyer",
+      "status": "Pending Review"
+    },
+    {
+      "title": "Authorization Engine Incident Alert",
+      "description": "Identity Code: AEI-2026-0009 | Name: Vivaan Joshi | Category: Authorization Operations | Owner Name: Vivaan Joshi",
+      "status": "Approved"
+    },
+    {
+      "title": "Authorization Engine Audit Log Review",
+      "description": "Identity Code: AEI-2026-0010 | Name: Sara Khan | Category: Authorization Service | Owner Name: Sara Khan",
+      "status": "In Progress"
+    }
+  ],
+  "transactions": [
+    {
+      "type": "Authorize Access",
+      "amount": 100,
+      "note": "Authorize Access for authorization engine with clear steps, ownership, and audit-ready status updates."
+    },
+    {
+      "type": "Log Incident",
+      "amount": 200,
+      "note": "Log Incident for authorization engine with clear steps, ownership, and audit-ready status updates."
+    },
+    {
+      "type": "Review Security Audit",
+      "amount": 300,
+      "note": "Review Security Audit for authorization engine with clear steps, ownership, and audit-ready status updates."
+    }
+  ],
+  "domainEntities": [
+    {
+      "name": "AuthorizationEngineIdentity",
+      "plural": "Authorization Engine Identities",
+      "route": "/authorization-engine-identities",
+      "seed": [
+        {
+          "identityCode": "AEI-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Authorization Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "accessLevel": 14,
+          "department": "Authorization Operations",
+          "title": "Authorization Engine Incident Alert"
+        },
+        {
+          "identityCode": "AEI-2026-0002",
+          "name": "Diya Patel",
+          "category": "Authorization Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "accessLevel": 21,
+          "department": "Authorization Service",
+          "title": "Authorization Engine Audit Log Review"
+        },
+        {
+          "identityCode": "AEI-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Authorization Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "accessLevel": 28,
+          "department": "Authorization Review",
+          "title": "Authorization Engine Threat Signal"
+        },
+        {
+          "identityCode": "AEI-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Authorization Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "accessLevel": 35,
+          "department": "Authorization Support",
+          "title": "Authorization Engine Access Request"
+        },
+        {
+          "identityCode": "AEI-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Authorization Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "accessLevel": 42,
+          "department": "Authorization Operations",
+          "title": "Authorization Engine Incident Alert"
+        },
+        {
+          "identityCode": "AEI-2026-0006",
+          "name": "Isha Nair",
+          "category": "Authorization Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "accessLevel": 49,
+          "department": "Authorization Service",
+          "title": "Authorization Engine Audit Log Review"
+        },
+        {
+          "identityCode": "AEI-2026-0007",
+          "name": "Arjun Verma",
+          "category": "Authorization Review",
+          "ownerName": "Arjun Verma",
+          "status": "Active",
+          "accessLevel": 56,
+          "department": "Authorization Review",
+          "title": "Authorization Engine Threat Signal"
+        },
+        {
+          "identityCode": "AEI-2026-0008",
+          "name": "Meera Iyer",
+          "category": "Authorization Support",
+          "ownerName": "Meera Iyer",
+          "status": "Pending Review",
+          "accessLevel": 63,
+          "department": "Authorization Support",
+          "title": "Authorization Engine Access Request"
+        },
+        {
+          "identityCode": "AEI-2026-0009",
+          "name": "Vivaan Joshi",
+          "category": "Authorization Operations",
+          "ownerName": "Vivaan Joshi",
+          "status": "Approved",
+          "accessLevel": 70,
+          "department": "Authorization Operations",
+          "title": "Authorization Engine Incident Alert"
+        },
+        {
+          "identityCode": "AEI-2026-0010",
+          "name": "Sara Khan",
+          "category": "Authorization Service",
+          "ownerName": "Sara Khan",
+          "status": "In Progress",
+          "accessLevel": 77,
+          "department": "Authorization Service",
+          "title": "Authorization Engine Audit Log Review"
+        }
+      ]
+    },
+    {
+      "name": "AuthorizationEngineAccessRequest",
+      "plural": "Authorization Engine Access Requests",
+      "route": "/authorization-engine-access-requests",
+      "seed": [
+        {
+          "accessRequestCode": "AEAR-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Authorization Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "requestNo": "AEAR-2026-0001",
+          "requestedArea": "Pune",
+          "approvalStatus": "Active",
+          "title": "Authorization Engine Incident Alert"
+        },
+        {
+          "accessRequestCode": "AEAR-2026-0002",
+          "name": "Diya Patel",
+          "category": "Authorization Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "requestNo": "AEAR-2026-0002",
+          "requestedArea": "Mumbai",
+          "approvalStatus": "Pending Review",
+          "title": "Authorization Engine Audit Log Review"
+        },
+        {
+          "accessRequestCode": "AEAR-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Authorization Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "requestNo": "AEAR-2026-0003",
+          "requestedArea": "Bengaluru",
+          "approvalStatus": "Approved",
+          "title": "Authorization Engine Threat Signal"
+        },
+        {
+          "accessRequestCode": "AEAR-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Authorization Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "requestNo": "AEAR-2026-0004",
+          "requestedArea": "Hyderabad",
+          "approvalStatus": "In Progress",
+          "title": "Authorization Engine Access Request"
+        },
+        {
+          "accessRequestCode": "AEAR-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Authorization Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "requestNo": "AEAR-2026-0005",
+          "requestedArea": "Ahmedabad",
+          "approvalStatus": "Closed",
+          "title": "Authorization Engine Incident Alert"
+        },
+        {
+          "accessRequestCode": "AEAR-2026-0006",
+          "name": "Isha Nair",
+          "category": "Authorization Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "requestNo": "AEAR-2026-0006",
+          "requestedArea": "Jaipur",
+          "approvalStatus": "Escalated",
+          "title": "Authorization Engine Audit Log Review"
+        }
+      ]
+    },
+    {
+      "name": "AuthorizationEngineDevice",
+      "plural": "Authorization Engine Devices",
+      "route": "/authorization-engine-devices",
+      "seed": [
+        {
+          "deviceCode": "AED-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Authorization Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "deviceType": "Authorization Operations",
+          "location": "Pune",
+          "title": "Authorization Engine Incident Alert"
+        },
+        {
+          "deviceCode": "AED-2026-0002",
+          "name": "Diya Patel",
+          "category": "Authorization Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "deviceType": "Authorization Service",
+          "location": "Mumbai",
+          "title": "Authorization Engine Audit Log Review"
+        },
+        {
+          "deviceCode": "AED-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Authorization Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "deviceType": "Authorization Review",
+          "location": "Bengaluru",
+          "title": "Authorization Engine Threat Signal"
+        },
+        {
+          "deviceCode": "AED-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Authorization Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "deviceType": "Authorization Support",
+          "location": "Hyderabad",
+          "title": "Authorization Engine Access Request"
+        },
+        {
+          "deviceCode": "AED-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Authorization Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "deviceType": "Authorization Operations",
+          "location": "Ahmedabad",
+          "title": "Authorization Engine Incident Alert"
+        },
+        {
+          "deviceCode": "AED-2026-0006",
+          "name": "Isha Nair",
+          "category": "Authorization Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "deviceType": "Authorization Service",
+          "location": "Jaipur",
+          "title": "Authorization Engine Audit Log Review"
+        }
+      ]
+    },
+    {
+      "name": "AuthorizationEngineIncident",
+      "plural": "Authorization Engine Incidents",
+      "route": "/authorization-engine-incidents",
+      "seed": [
+        {
+          "incidentCode": "AEI-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Authorization Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "incidentNo": "AEI-2026-0001",
+          "severity": "High",
+          "reportedDate": "2026-05-01",
+          "title": "Authorization Engine Incident Alert"
+        },
+        {
+          "incidentCode": "AEI-2026-0002",
+          "name": "Diya Patel",
+          "category": "Authorization Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "incidentNo": "AEI-2026-0002",
+          "severity": "Medium",
+          "reportedDate": "2026-05-02",
+          "title": "Authorization Engine Audit Log Review"
+        },
+        {
+          "incidentCode": "AEI-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Authorization Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "incidentNo": "AEI-2026-0003",
+          "severity": "Low",
+          "reportedDate": "2026-05-03",
+          "title": "Authorization Engine Threat Signal"
+        },
+        {
+          "incidentCode": "AEI-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Authorization Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "incidentNo": "AEI-2026-0004",
+          "severity": "Critical",
+          "reportedDate": "2026-05-04",
+          "title": "Authorization Engine Access Request"
+        },
+        {
+          "incidentCode": "AEI-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Authorization Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "incidentNo": "AEI-2026-0005",
+          "severity": "High",
+          "reportedDate": "2026-05-05",
+          "title": "Authorization Engine Incident Alert"
+        },
+        {
+          "incidentCode": "AEI-2026-0006",
+          "name": "Isha Nair",
+          "category": "Authorization Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "incidentNo": "AEI-2026-0006",
+          "severity": "Medium",
+          "reportedDate": "2026-05-06",
+          "title": "Authorization Engine Audit Log Review"
+        }
+      ]
+    },
+    {
+      "name": "AuthorizationEngineAuditLog",
+      "plural": "Authorization Engine Audit Logs",
+      "route": "/authorization-engine-audit-logs",
+      "seed": [
+        {
+          "auditLogCode": "AEAL-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Authorization Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "auditNo": "AEAL-2026-0001",
+          "eventType": "Authorization Operations",
+          "riskLevel": "High",
+          "title": "Authorization Engine Incident Alert"
+        },
+        {
+          "auditLogCode": "AEAL-2026-0002",
+          "name": "Diya Patel",
+          "category": "Authorization Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "auditNo": "AEAL-2026-0002",
+          "eventType": "Authorization Service",
+          "riskLevel": "Medium",
+          "title": "Authorization Engine Audit Log Review"
+        },
+        {
+          "auditLogCode": "AEAL-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Authorization Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "auditNo": "AEAL-2026-0003",
+          "eventType": "Authorization Review",
+          "riskLevel": "Low",
+          "title": "Authorization Engine Threat Signal"
+        },
+        {
+          "auditLogCode": "AEAL-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Authorization Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "auditNo": "AEAL-2026-0004",
+          "eventType": "Authorization Support",
+          "riskLevel": "Critical",
+          "title": "Authorization Engine Access Request"
+        },
+        {
+          "auditLogCode": "AEAL-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Authorization Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "auditNo": "AEAL-2026-0005",
+          "eventType": "Authorization Operations",
+          "riskLevel": "High",
+          "title": "Authorization Engine Incident Alert"
+        },
+        {
+          "auditLogCode": "AEAL-2026-0006",
+          "name": "Isha Nair",
+          "category": "Authorization Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "auditNo": "AEAL-2026-0006",
+          "eventType": "Authorization Service",
+          "riskLevel": "Medium",
+          "title": "Authorization Engine Audit Log Review"
+        }
+      ]
+    }
+  ]
+}
